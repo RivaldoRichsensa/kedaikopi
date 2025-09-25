@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="id" class="transition-colors">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KedaiKopi – Menu & Resep Kopi</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <script>
+      function toggleMode() {
+        document.documentElement.classList.toggle('dark');
+        const current = document.documentElement.classList.contains('dark') ? '🌙 Gelap' : '☀️ Terang';
+        document.getElementById('modeLabel').innerText = current;
+      }
+    </script>
+    <style>
+      body { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace; }
+      .dark body { background: #0c0a09; color: #f5f5f4; }
+      .dark header, .dark footer, .dark section, .dark article, .dark div { background-color: rgba(28,25,23,0.9) !important; color: #f5f5f4; }
+    </style>
+  </head>
+  <body class="bg-gradient-to-b from-amber-50 to-amber-200 text-stone-800 dark:from-stone-900 dark:to-stone-950 dark:text-stone-100">
+    <!-- Navbar -->
+    <header class="sticky top-0 bg-white bg-opacity-80 dark:bg-stone-900 dark:bg-opacity-80 backdrop-blur border-b border-black/5 dark:border-white/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+        <a href="#" class="font-black text-xl">☕ KedaiKopi</a>
+        <button onclick="toggleMode()" class="border rounded-xl px-3 py-1 text-sm hover:shadow transition">
+          <span id="modeLabel">☀️ Terang</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="relative overflow-hidden">
+      <img src="https://images.unsplash.com/photo-1504754524776-8f4f37790ca0?q=80&w=1600&auto=format&fit=crop" alt="coffee banner" class="absolute inset-0 h-full w-full object-cover opacity-30" />
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative">
+        <div class="max-w-2xl">
+          <h1 class="text-4xl md:text-6xl font-extrabold leading-tight">
+            Temukan Menu <span class="text-amber-600">Kopi Favorit</span> Kamu
+          </h1>
+          <p class="mt-4 text-base md:text-lg opacity-90">
+            “Hidup butuh kopi, biar lebih berarti.”
+          </p>
+          <div class="mt-6 flex gap-3">
+            <a href="#about" class="border px-5 py-3 rounded-2xl hover:shadow">Tentang Kopi</a>
+            <a href="#menu" class="border px-5 py-3 rounded-2xl hover:shadow">Jelajahi Menu</a>
+            <a href="#how" class="border px-5 py-3 rounded-2xl hover:shadow">Belajar Seduh</a>
+            <a href="#tools" class="border px-5 py-3 rounded-2xl hover:shadow">Alat-alat Kopi</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section id="menu" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+      <h2 class="text-3xl font-extrabold mb-8">Menu Kopi</h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Card Example -->
+<!-- Espresso -->
+        <article class="rounded-3xl overflow-hidden border bg-white dark:bg-stone-800 shadow hover:shadow-xl">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=1400&auto=format&fit=crop" alt="Espresso" class="h-48 w-full object-cover" />
+          <div class="p-5">
+            <h3 class="text-xl font-bold">Espresso</h3>
+            <p class="mt-2 text-sm opacity-80">Shot kopi pekat sebagai dasar banyak minuman kopi.</p>
+            <h4 class="mt-4 font-semibold">Bahan:</h4>
+            <ul class="list-disc pl-5 text-sm">
+              <li>18–20 g biji kopi (grind halus)</li>
+              <li>40–50 ml air</li>
+            </ul>
+            <h4 class="mt-4 font-semibold">Langkah:</h4>
+            <ol class="list-decimal pl-5 text-sm">
+              <li>Panaskan mesin & portafilter.</li>
+              <li>Timbang dan giling kopi.</li>
+              <li>Tamp merata lalu ekstrak 25–30 detik.</li>
+            </ol>
+          </div>
+        </article>
+<!-- Cappucino -->
+        <article class="rounded-3xl overflow-hidden border bg-white dark:bg-stone-800 shadow hover:shadow-xl">
+          <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?q=80&w=1400&auto=format&fit=crop" alt="Cappuccino" class="h-48 w-full object-cover" />
+          <div class="p-5">
+            <h3 class="text-xl font-bold">Cappuccino</h3>
+            <p class="mt-2 text-sm opacity-80">Espresso dengan foam, susu, dan kopi yang seimbang.</p>
+            <h4 class="mt-4 font-semibold">Bahan:</h4>
+            <ul class="list-disc pl-5 text-sm">
+              <li>1 shot espresso</li>
+              <li>120 ml susu</li>
+            </ul>
+            <h4 class="mt-4 font-semibold">Langkah:</h4>
+            <ol class="list-decimal pl-5 text-sm">
+              <li>Steam susu 60–65°C.</li>
+              <li>Tarik 1 shot espresso.</li>
+              <li>Tuang susu dan foam di atasnya.</li>
+            </ol>
+          </div>
+        </article>
+<!-- Latte -->
+        <article class="rounded-3xl overflow-hidden border bg-white dark:bg-stone-800 shadow hover:shadow-xl">
+          <img src="https://www.bomcafe.com.au/wp-content/uploads/elementor/thumbs/Vanilla-latte-scaled-ptsl0peg7g1euwb29tczl7dweegt09d9vkn5frhuuo.jpg" alt="Latte" class="h-48 w-full object-cover" />
+          <div class="p-5">
+            <h3 class="text-xl font-bold">Latte</h3>
+            <p class="mt-2 text-sm opacity-80">Espresso dengan susu lebih banyak, creamy dan lembut.</p>
+            <h4 class="mt-4 font-semibold">Bahan:</h4>
+            <ul class="list-disc pl-5 text-sm">
+              <li>1 shot espresso</li>
+              <li>180 ml susu</li>
+            </ul>
+            <h4 class="mt-4 font-semibold">Langkah:</h4>
+            <ol class="list-decimal pl-5 text-sm">
+              <li>Steam susu 55–60°C.</li>
+              <li>Tuang ke espresso sambil membuat latte art.</li>
+            </ol>
+          </div>
+        </article>
+<!-- Caramel Macchiato -->
+        <article class="rounded-3xl overflow-hidden border bg-white dark:bg-stone-800 shadow hover:shadow-xl">
+          <img src="https://www.thecookierookie.com/wp-content/uploads/2021/08/iced-honey-almondmilk-flat-white-recipe-3-768x1152.jpg" alt="Latte" class="h-48 w-full object-cover" />
+          <div class="p-5">
+            <h3 class="text-xl font-bold">Caramel Macchiato</h3>
+            <p class="mt-2 text-sm opacity-80">Espresso dengan susu lebih banyak, creamy dan lembut.</p>
+            <h4 class="mt-4 font-semibold">Bahan:</h4>
+            <ul class="list-disc pl-5 text-sm">
+              <li>1 shot espresso</li>
+              <li>150 ml susu</li>
+              <li>2 sdm sirup karamel</li>
+            </ul>
+            <h4 class="mt-4 font-semibold">Langkah:</h4>
+            <ol class="list-decimal pl-5 text-sm">
+              <li>Steam susu sampai hangat dan berbuih halus.</li>
+              <li>Tambahkan sirup karamel ke dalam susu.</li>
+              <li>Tuang espresso di atasnya, beri tambahan drizzle karamel.</li>
+            </ol>
+          </div>
+        </article>
+<!-- Mocha -->
+        <article class="rounded-3xl overflow-hidden border bg-white dark:bg-stone-800 shadow hover:shadow-xl">
+          <img src="https://thumbs.dreamstime.com/b/cup-cappuccino-coffee-cup-cappuccino-coffee-wooden-table-115528311.jpg" alt="Latte" class="h-48 w-full object-cover" />
+          <div class="p-5">
+            <h3 class="text-xl font-bold">Mocha</h3>
+            <p class="mt-2 text-sm opacity-80">Espresso dengan susu lebih banyak, creamy dan lembut.</p>
+            <h4 class="mt-4 font-semibold">Bahan:</h4>
+            <ul class="list-disc pl-5 text-sm">
+              <li>1 shot espresso</li>
+              <li>150 ml susu</li>
+              <li>1 sdm bubuk cokelat atau 2 sdm saus cokelat</li>
+            </ul>
+            <h4 class="mt-4 font-semibold">Langkah:</h4>
+            <ol class="list-decimal pl-5 text-sm">
+              <li>Campurkan cokelat dengan espresso panas.</li>
+              <li>Steam susu sampai 60°C.</li>
+              <li>Tuang susu ke dalam campuran cokelat-espresso, aduk rata.</li>
+              <li>Bisa ditambahkan whipped cream di atasnya.</li>
+            </ol>
+          </div>
+        </article>
+<!-- Affogato -->
+        <article class="rounded-3xl overflow-hidden border bg-white dark:bg-stone-800 shadow hover:shadow-xl">
+          <img src="https://i.pinimg.com/736x/09/12/0e/09120efecb846d0e60520e3d86f7d197.jpg" alt="Latte" class="h-48 w-full object-cover" />
+          <div class="p-5">
+            <h3 class="text-xl font-bold">Affogato</h3>
+            <p class="mt-2 text-sm opacity-80">Espresso dengan susu lebih banyak, creamy dan lembut.</p>
+            <h4 class="mt-4 font-semibold">Bahan:</h4>
+            <ul class="list-disc pl-5 text-sm">
+              <li>1 scoop es krim vanila</li>
+              <li>1 shot espresso panas</li>
+            </ul>
+            <h4 class="mt-4 font-semibold">Langkah:</h4>
+            <ol class="list-decimal pl-5 text-sm">
+              <li>Masukkan es krim ke dalam gelas kecil.</li>
+              <li>Siram langsung dengan espresso panas.</li>
+              <li>Sajikan segera sebelum es krim meleleh.</li>
+            </ol>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- How-to Section -->
+    <section id="how" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+      <h2 class="text-2xl md:text-3xl font-extrabold mb-6">Panduan Dasar Penyeduhan</h2>
+      <div class="grid md:grid-cols-3 gap-6 text-sm">
+        <div class="rounded-2xl border p-6 bg-white dark:bg-stone-800">
+          <h3 class="font-semibold">1. Rasio & Gilingan</h3>
+          <p class="mt-2 opacity-80">Gunakan rasio 1:15 untuk filter, 1:2 untuk espresso. Sesuaikan gilingan kopi.</p>
+        </div>
+        <div class="rounded-2xl border p-6 bg-white dark:bg-stone-800">
+          <h3 class="font-semibold">2. Suhu & Waktu</h3>
+          <p class="mt-2 opacity-80">Air 92–96°C, perhatikan waktu ekstraksi agar rasa seimbang.</p>
+        </div>
+        <div class="rounded-2xl border p-6 bg-white dark:bg-stone-800">
+          <h3 class="font-semibold">3. Susu & Foam</h3>
+          <p class="mt-2 opacity-80">Steam susu dingin 55–65°C hingga microfoam lembut.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="rounded-3xl overflow-hidden border">
+          <img src="https://static.independent.co.uk/2022/08/02/10/iStock-1282882269.jpg" alt="barista" class="w-full h-full object-cover" />
+        </div>
+        <div>
+          <h2 class="text-3xl font-extrabold">Tentang KedaiKopi</h2>
+          <p class=" text-justify mt-3 opacity-80">KopiKita adalah katalog kopi interaktif yang dirancang untuk membantu Anda memilih minuman favorit dan mempelajari cara membuatnya di rumah. Kopi tidak hanya sekadar minuman, melainkan sebuah pengalaman. Ada beberapa alasan mengapa kopi memiliki daya tarik tersendiri:</p>
+          <ul class=" text-justify space-y-2 text-sm list-disc pl-5">
+            <li class="font font-bold">Aroma & Rasa yang Kaya</li><p>Setiap varietas kopi (Arabika, Robusta, Liberika) memiliki karakter rasa berbeda, mulai dari fruity, nutty, chocolaty, hingga smoky.</p>
+            <li class="font font-bold">Budaya & Identitas</li><p>Di banyak negara, termasuk Indonesia, kopi sudah menjadi bagian identitas budaya dan bahkan komoditas ekonomi yang penting.</p>
+            <li class="font font-bold">Ritual & Kebersamaan</li><p>Minum kopi sering dikaitkan dengan aktivitas sosial, mulai dari obrolan santai di warung kopi hingga diskusi serius di café modern.</p>
+            <li class="font font-bold">Energi & Produktivitas</li><p>Kandungan kafein menjadikan kopi teman setia pekerja, mahasiswa, hingga seniman yang butuh inspirasi.</p>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tools Section -->
+<section id="tools" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
+  <h2 class="text-2xl md:text-3xl font-extrabold mb-6">Alat Penyeduhan Kopi</h2>
+  <div class="grid md:grid-cols-3 gap-6 text-sm">
+    <!-- Grinder -->
+    <div class="rounded-2xl border p-6 bg-white dark:bg-stone-800 shadow hover:shadow-lg transition">
+      <img src="https://lh5.googleusercontent.com/EubX1LiQfHhd3PoA9sMYXJ-GCtrf4aNjVcPi6z1GZuG4yuMrOv-mVriobPj9g7kaAHq7poWA9jDRjOWg67YUL4RXn1oZgat2Tg0kqlqSbI2JAt98LXv2uVAx2djljOETDfgIcsgG" alt="Grinder" class="h-40 w-full object-cover rounded-lg" />
+      <h3 class="font-semibold mt-4">Coffee Grinder</h3>
+      <p class="mt-2 opacity-80">Digunakan untuk menggiling biji kopi sesuai kebutuhan (halus untuk espresso, kasar untuk french press).</p>
+    </div>
+    <!-- French Press -->
+    <div class="rounded-2xl border p-6 bg-white dark:bg-stone-800 shadow hover:shadow-lg transition">
+      <img src="https://suddencoffee.com/wp-content/uploads/2024/02/French-Press-Coffee-1024x585.jpg" alt="French Press" class="h-40 w-full object-cover rounded-lg" />
+      <h3 class="font-semibold mt-4">French Press</h3>
+      <p class="mt-2 opacity-80">Metode manual dengan tekanan plunger, menghasilkan kopi dengan body tebal.</p>
+    </div>
+    <!-- V60 -->
+    <div class="rounded-2xl border p-6 bg-white dark:bg-stone-800 shadow hover:shadow-lg transition">
+      <img src="https://tse3.mm.bing.net/th/id/OIP.icn0OIvIDzD9P6-UMVRCYQHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="V60" class="h-40 w-full object-cover rounded-lg" />
+      <h3 class="font-semibold mt-4">V60 Dripper</h3>
+      <p class="mt-2 opacity-80">Alat pour-over dengan filter kertas, menghasilkan rasa kopi yang bersih dan aromatik.</p>
+    </div>
+    <!-- Espresso Machine -->
+    <div class="rounded-2xl border p-6 bg-white dark:bg-stone-800 shadow hover:shadow-lg transition">
+      <img src="https://mutiaragemilang.id/wp-content/uploads/2023/09/espresso-parts2.png" alt="Espresso Machine" class="h-40 w-full object-cover rounded-lg" />
+      <h3 class="font-semibold mt-4">Mesin Espresso</h3>
+      <p class="mt-2 opacity-80">Mesin standar barista untuk membuat espresso, cappuccino, latte, dan varian kopi lainnya.</p>
+    </div>
+    <!-- Moka Pot -->
+    <div class="rounded-2xl border p-6 bg-white dark:bg-stone-800 shadow hover:shadow-lg transition">
+      <img src="https://www.bialetti.com/media/wysiwyg/moka-express-edit-bigger.jpg" alt="Moka Pot" class="h-40 w-full object-cover rounded-lg" />
+      <h3 class="font-semibold mt-4">Moka Pot</h3>
+      <p class="mt-2 opacity-80">Alat klasik Italia dengan tekanan uap, cocok untuk membuat kopi pekat ala espresso.</p>
+    </div>
+    <!-- Milk Frother -->
+    <div class="rounded-2xl border p-6 bg-white dark:bg-stone-800 shadow hover:shadow-lg transition">
+      <img src="https://www.thespruceeats.com/thmb/O1HMXvvg40sg_timFv-WPb7Ylxs=/1500x1000/filters:no_upscale():max_bytes(150000):strip_icc()/Powerlix-Milk-Frother-1-857aa270e0f64b90956c3071872f5407.jpg" alt="Milk Frother" class="h-40 w-full object-cover rounded-lg" />
+      <h3 class="font-semibold mt-4">Milk Frother</h3>
+      <p class="mt-2 opacity-80">Digunakan untuk membuat foam susu yang lembut untuk cappuccino, latte, dan macchiato.</p>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Footer -->
+    <footer class="border-t py-10 text-sm bg-white bg-opacity-70 dark:bg-stone-900 dark:bg-opacity-80">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center">
+        <p class="opacity-70">© 2025 KedaiKopi. Dibuat dengan ❤ dan kafein.</p>
+        <div class="flex gap-4">
+          <a href="#" class="hover:underline">Instagram</a>
+          <a href="#" class="hover:underline">TikTok</a>
+          <a href="#" class="hover:underline">YouTube</a>
+          <a href="#" class="hover:underline">📍Maps</a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
